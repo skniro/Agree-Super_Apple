@@ -8,7 +8,7 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 
 public class HasteAppleSaplingGenerator {
     public static final TreeGrower HasteAppleSapling =
-            new TreeGrower("hasteapplesapling",
+            new TreeGrower(
                     WeightedList.of(AgreeTreeConfiguredFeatures.HASTE_APPLE_TREE),
                     WeightedList.of(),
                     WeightedList.of(),

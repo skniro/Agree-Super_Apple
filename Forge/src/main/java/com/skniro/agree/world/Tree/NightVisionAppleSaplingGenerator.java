@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 
 public class NightVisionAppleSaplingGenerator {
     public static final TreeGrower NightVisionAppleSapling =
-            new TreeGrower("nightvisionapplesapling",
+            new TreeGrower(
                     WeightedList.of(AgreeTreeConfiguredFeatures.NIGHT_VISION_APPLE_TREE),
                     WeightedList.of(),
                     WeightedList.of(),

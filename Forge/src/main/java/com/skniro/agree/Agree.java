@@ -32,11 +32,11 @@ public class Agree {
         AgreeItems.registerModItems(modEventBus);
         AgreeBlocks.registerAgreeBlocks(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
-
+        GoldenAppleDispenserBehaviors.register(modEventBus);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
-        GoldenAppleDispenserBehaviors.register();
+
     }
 
     @Mod.EventBusSubscriber(modid = MOD_ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)

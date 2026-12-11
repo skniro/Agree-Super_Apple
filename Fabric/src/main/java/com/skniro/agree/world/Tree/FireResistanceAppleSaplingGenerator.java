@@ -8,7 +8,7 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 
 public class FireResistanceAppleSaplingGenerator {
     public static final TreeGrower FireResistanceApple =
-            new TreeGrower("fireresistanceapplesapling",
+            new TreeGrower(
                     WeightedList.of(AgreeTreeConfiguredFeatures.FIRE_RESISTANCE_APPLE_TREE),
                     WeightedList.of(),
                     WeightedList.of(),

@@ -35,13 +35,14 @@ public class Agree {
         AgreeItems.registerModItems(modEventBus);
         AgreeBlocks.registerAgreeBlocks(modEventBus);
         ModCreativeModeTabs.register(modEventBus);
+        GoldenAppleDispenserBehaviors.register(modEventBus);
         // Register ourselves for server and other game events we are interested in
         NeoForge.EVENT_BUS.register(this);
 
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {
-        GoldenAppleDispenserBehaviors.register();
+
     }
 
     @SubscribeEvent

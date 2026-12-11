@@ -13,6 +13,7 @@ import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.neoforged.bus.api.IEventBus;
@@ -26,13 +27,13 @@ public class AgreeBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(Agree.MOD_ID);
 
     public static final Supplier<Block> RUBY_BLOCK = registerBlock("ruby_block",
-            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_RED).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL));
+            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_RED).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(BlockSoundSets.METAL));
 
     //Ore
     public static final Supplier<Block> RUBY_ORE = registerBlock("ruby_ore",
             (properties)-> new DropExperienceBlock(UniformInt.of(3, 7), properties), BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(3.0F, 3.0F));
     public static final Supplier<Block> DEEPSLATE_RUBY_ORE = registerBlock("deepslate_ruby_ore",
-            (properties)-> new DropExperienceBlock(UniformInt.of(3, 7), properties), BlockBehaviour.Properties.of().requiresCorrectToolForDrops().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).sound(SoundType.DEEPSLATE));
+            (properties)-> new DropExperienceBlock(UniformInt.of(3, 7), properties), BlockBehaviour.Properties.of().requiresCorrectToolForDrops().mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).sound(BlockSoundSets.DEEPSLATE));
 
 
     //SAPLING

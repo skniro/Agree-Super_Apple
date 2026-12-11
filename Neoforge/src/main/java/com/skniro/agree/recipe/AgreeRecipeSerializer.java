@@ -11,7 +11,7 @@ import java.util.function.Supplier;
 
 
 public class AgreeRecipeSerializer{
-    public static final DeferredRegister<RecipeSerializer<?>> RECIPE_SERIALIZER = DeferredRegister.create(BuiltInRegistries.RECIPE_SERIALIZER, Agree.MOD_ID);
+    public static final DeferredRegister<RecipeSerializer<?>> RECIPE_SERIALIZER = DeferredRegister.create(BuiltInRegistries.RECIPE_SERIALIZER.key(), Agree.MOD_ID);
 
     public static final Supplier<RecipeSerializer<SuspiciousAppleRecipe>> SUSPICIOUS_APPLE =
             RECIPE_SERIALIZER.register("crafting_special_suspiciousapple",

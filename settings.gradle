@@ -19,7 +19,7 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'Agree-SuperApple-26.3'
+rootProject.name = 'Agree-SuperApple-26.4'
 //include("Fabric", "Neoforge")
 include("Fabric", "Forge", "Neoforge")
 

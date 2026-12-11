@@ -8,7 +8,7 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 
 public class VillageHeroAppleSaplingGenerator {
     public static final TreeGrower VillageHeroSapling =
-            new TreeGrower("villageheroapplesapling",
+            new TreeGrower(
                     WeightedList.of(AgreeTreeConfiguredFeatures.HERO_VILLAGE_APPLE_TREE),
                     WeightedList.of(),
                     WeightedList.of(),

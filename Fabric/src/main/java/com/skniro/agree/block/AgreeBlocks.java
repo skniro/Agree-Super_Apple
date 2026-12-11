@@ -17,8 +17,8 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.FlowerPotBlock;
 import net.minecraft.world.level.block.SaplingBlock;
-import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.TintedParticleLeavesBlock;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import java.util.function.Function;
@@ -26,13 +26,13 @@ import java.util.logging.Logger;
 
 public class AgreeBlocks {
     public static final Block RUBY_BLOCK = registerBlock("ruby_block",
-            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(SoundType.METAL));
+            Block::new, BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).requiresCorrectToolForDrops().strength(5.0F, 6.0F).sound(BlockSoundSets.METAL));;
 
     //Ore
     public static final Block RUBY_ORE = registerBlock("ruby_ore",
             (settings)-> new DropExperienceBlock(UniformInt.of(3, 7), settings), BlockBehaviour.Properties.of().requiresCorrectToolForDrops().strength(3.0F, 3.0F));
     public static final Block DEEPSLATE_RUBY_ORE = registerBlock("deepslate_ruby_ore",
-            (settings)-> new DropExperienceBlock(UniformInt.of(3, 7), settings), BlockBehaviour.Properties.ofFullCopy(RUBY_ORE).mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).sound(SoundType.DEEPSLATE));
+            (settings)-> new DropExperienceBlock(UniformInt.of(3, 7), settings), BlockBehaviour.Properties.ofFullCopy(RUBY_ORE).mapColor(MapColor.DEEPSLATE).strength(4.5F, 3.0F).sound(BlockSoundSets.DEEPSLATE));
 
 
 

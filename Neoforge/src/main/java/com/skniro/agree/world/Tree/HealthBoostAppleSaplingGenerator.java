@@ -7,7 +7,7 @@ import net.minecraft.world.level.block.grower.TreeGrower;
 
 public class HealthBoostAppleSaplingGenerator {
     public static final TreeGrower HealthBoostAppleSapling =
-            new TreeGrower("healthboostapplesapling",
+            new TreeGrower(
                     WeightedList.of(AgreeTreeConfiguredFeatures.HEALTH_BOOST_APPLE_TREE),
                     WeightedList.of(),
                     WeightedList.of(),
